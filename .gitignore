@@ -1,7 +1,0 @@
-__pycache__/
-.pytest_cache/
-*.pyc
-.venv/
-runs/
-data/*.sqlite
-data/hot_state.json
